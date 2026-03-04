@@ -1,0 +1,90 @@
+[
+    {
+        "id": 1,
+        "title": "Quantum Computing Summit",
+        "description": "Explore the future of qubits and quantum algorithms.",
+        "date": "2026-05-15",
+        "time": "10:00 AM",
+        "totalSeats": 50,
+        "remainingSeats": 48,
+        "type": "offline",
+        "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": 2,
+        "title": "AI Ethics Workshop",
+        "description": "Discussing the moral implications of artificial intelligence.",
+        "date": "2026-05-16",
+        "time": "02:00 PM",
+        "totalSeats": 30,
+        "remainingSeats": 2,
+        "type": "online",
+        "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": 3,
+        "title": "Full Stack Dev-Fest",
+        "description": "Intensive workshop on modern web technologies.",
+        "date": "2026-05-17",
+        "time": "09:30 AM",
+        "totalSeats": 100,
+        "remainingSeats": 100,
+        "type": "offline",
+        "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": 4,
+        "title": "Cybersecurity Boot Camp",
+        "description": "Hands-on training for ethical hacking and defense.",
+        "date": "2026-05-18",
+        "time": "11:00 AM",
+        "totalSeats": 40,
+        "remainingSeats": 0,
+        "type": "offline",
+        "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": 5,
+        "title": "Blockchain & Web3 Expo",
+        "description": "Deep dive into decentralized finance and NFTs.",
+        "date": "2026-05-19",
+        "time": "01:00 PM",
+        "totalSeats": 60,
+        "remainingSeats": 45,
+        "type": "online",
+        "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": 6,
+        "title": "UI/UX Design Masterclass",
+        "description": "Crafting premium user experiences with Figma.",
+        "date": "2026-05-20",
+        "time": "04:00 PM",
+        "totalSeats": 25,
+        "remainingSeats": 5,
+        "type": "online",
+        "image": "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": 7,
+        "title": "Robotics & IoT Fair",
+        "description": "Showcasing the latest in hardware and automation.",
+        "date": "2026-05-21",
+        "time": "10:30 AM",
+        "totalSeats": 80,
+        "remainingSeats": 12,
+        "type": "offline",
+        "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+        "id": 1,
+        "title": "Cloud Native Summit",
+        "description": "Scaling applications with Kubernetes and Docker.",
+        "date": "2026-05-22",
+        "time": "09:00 AM",
+        "totalSeats": 120,
+        "remainingSeats": 120,
+        "type": "online",
+        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=400"
+    }
+]
